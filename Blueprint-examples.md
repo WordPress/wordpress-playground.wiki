@@ -4,3 +4,10 @@ This page contains some common Blueprint examples that you can use to get starte
 
 - [Try Blueprint](https://playground.wordpress.net/?blueprint-url=https://gist.githubusercontent.com/bgrgicak/0784d4d67d0b57657957c9d7c85cdea0/raw/blueprint.json)
 - [View Blueprint](https://gist.githubusercontent.com/bgrgicak/0784d4d67d0b57657957c9d7c85cdea0/raw/blueprint.json)
+
+## Load PHP code on every request (mu-plugin)
+
+If you need to have code running on every request just like with mu-plugins. You can use the `writeFile` step to add code to mu-plugins.
+
+- [Try Blueprint](https://playground.wordpress.net/?blueprint-url=https://gist.githubusercontent.com/bgrgicak/825e02c42c8141378fc83c3b83e343b4/raw/blueprint.json)
+- [View Blueprint](https://gist.githubusercontent.com/bgrgicak/825e02c42c8141378fc83c3b83e343b4/raw/blueprint.json)
