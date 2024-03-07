@@ -14,5 +14,5 @@ If you need to have code running on every request just like with mu-plugins. You
 
 ## Multisite with a preconfigured subsite
 
-- [Try Blueprint](https://playground.wordpress.net/?blueprint-url=https://gist.githubusercontent.com/bgrgicak/a7116edc984de0689521e0e4a5d6b875/raw/cace55974af745f1ed531b1219ca148f0f64bac4/blueprint.json)
-- [View Blueprint](https://gist.githubusercontent.com/bgrgicak/a7116edc984de0689521e0e4a5d6b875/raw/cace55974af745f1ed531b1219ca148f0f64bac4/blueprint.json)
+- [Try Blueprint](https://playground.wordpress.net/?blueprint-url=https://gist.githubusercontent.com/bgrgicak/a7116edc984de0689521e0e4a5d6b875/raw/blueprint.json)
+- [View Blueprint](https://gist.githubusercontent.com/bgrgicak/a7116edc984de0689521e0e4a5d6b875/raw/blueprint.json)
