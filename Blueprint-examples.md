@@ -9,5 +9,5 @@ This page contains some common Blueprint examples that you can use to get starte
 
 If you need to have code running on every request just like with mu-plugins. You can use the `writeFile` step to add code to mu-plugins.
 
-- [Try Blueprint](https://playground.wordpress.net/?blueprint-url=https://gist.githubusercontent.com/bgrgicak/825e02c42c8141378fc83c3b83e343b4/raw/blueprint.json)
-- [View Blueprint](https://gist.githubusercontent.com/bgrgicak/825e02c42c8141378fc83c3b83e343b4/raw/blueprint.json) 
+- [Try Blueprint](https://playground.wordpress.net/?blueprint-url=https://gist.githubusercontent.com/bgrgicak/825e02c42c8141378fc83c3b83e343b4/raw/permalink-blueprint.json)
+- [View Blueprint](https://gist.githubusercontent.com/bgrgicak/825e02c42c8141378fc83c3b83e343b4/raw/permalink-blueprint.json) 
