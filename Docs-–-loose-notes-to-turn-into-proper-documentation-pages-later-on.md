@@ -19,3 +19,8 @@ I understand why blanket Playground detection is tempting for setting up demo co
 If installing the plugin does something unexpected to the site content in either of these tools, the user will likely be surprised and assume the plugin is broken.
 
 Any Playground-specific variable or constant is a private API and may get renamed or disappear without a warning. A long-term goal for Playground is to have 1:1 feature parity with native PHP and be indistinguishable from it.
+
+More content:
+
+* https://github.com/WordPress/wordpress-playground/issues/483#issuecomment-2009360012
+* https://github.com/WordPress/wordpress-playground/issues/483#issuecomment-2009408222
