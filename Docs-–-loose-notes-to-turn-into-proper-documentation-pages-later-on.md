@@ -1,3 +1,19 @@
+## How to debug wasm?
+
+* Existing docs
+* https://github.com/vshymanskyy/awesome-wasm-tools/blob/main/README.md
+* https://github.com/WordPress/wordpress-playground/issues/1128
+* https://github.com/WordPress/wordpress-playground/issues/1078
+* https://github.com/WordPress/wordpress-playground/issues/134
+* Check these WASM PRs and the related discussions:
+    * https://github.com/WordPress/wordpress-playground/pull/993
+    * https://github.com/WordPress/wordpress-playground/pull/1115
+    * https://github.com/WordPress/wordpress-playground/pull/1114
+    * https://github.com/WordPress/wordpress-playground/pull/1104
+    * https://github.com/WordPress/wordpress-playground/issues/354
+
+---
+
 ## How do I detect if my code is running in Playground?
 
 From https://github.com/WordPress/wordpress-playground/issues/483:
