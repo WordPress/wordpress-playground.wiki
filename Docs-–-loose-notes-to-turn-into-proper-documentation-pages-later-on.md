@@ -1,3 +1,8 @@
+## Various questions and discussions
+
+* [How to self-host Playground, load Blueprints, embed it in WP?](https://wordpress.slack.com/archives/C04EWKGDJ0K/p1711536092257959) 
+* [How to load older WordPress releases?](https://github.com/WordPress/wordpress-playground/issues/994#issuecomment-2027158712)
+
 ## How to debug wasm?
 
 * Existing docs
