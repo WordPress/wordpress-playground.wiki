@@ -10,4 +10,4 @@ https://w.org/playground
 
 Specific tasks:
 
-* https://github.com/WordPress/wordpress-playground/issues/1254
+* [Contributing to end user documentation using Playground](https://github.com/WordPress/wordpress-playground/issues/1254)
