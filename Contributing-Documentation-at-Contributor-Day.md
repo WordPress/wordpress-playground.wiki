@@ -11,3 +11,4 @@ https://w.org/playground
 Specific tasks:
 
 * [Contributing to end user documentation using Playground](https://github.com/WordPress/wordpress-playground/issues/1254)
+* [How to demo your theme or your plugin with Playground?](https://github.com/WordPress/wordpress-playground/issues/1255)
