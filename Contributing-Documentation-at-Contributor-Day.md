@@ -12,3 +12,4 @@ Specific tasks:
 
 * [Contributing to end user documentation using Playground](https://github.com/WordPress/wordpress-playground/issues/1254)
 * [How to demo your theme or your plugin with Playground?](https://github.com/WordPress/wordpress-playground/issues/1255)
+* [How to add Pull Request previews to your repository?](https://github.com/WordPress/wordpress-playground/issues/1237)
