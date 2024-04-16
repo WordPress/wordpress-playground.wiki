@@ -19,5 +19,5 @@ There's also a lot of other ideas in the [Documentation Tracking Issue](https://
 ## Need help?
 
 * [Start a new issue](https://github.com/WordPress/wordpress-playground/issue/new) in this repository
-* Ping @zieladam @bgrgicak @brandonpayton
-* Ask a question on the #meta-playground WordPress.org Slack Channel 
+* Ping [@adamziel](https://github.com/adamziel) [@bgrgicak](https://github.com/bgrgicak) [@brandonpayton](https://github.com/brandonpayton)
+* Ask a question on the [#meta-playground](https://wordpress.slack.com/archives/C04EWKGDJ0K) WordPress.org Slack Channel 
