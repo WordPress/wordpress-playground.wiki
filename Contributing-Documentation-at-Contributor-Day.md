@@ -1,0 +1,13 @@
+Raw thoughts to organize:
+
+https://w.org/playground
+* [Introduction to WordPress Playground](https://developer.wordpress.org/news/2024/04/05/introduction-to-playground-running-wordpress-in-the-browser/)
+* https://wordpress.github.io/wordpress-playground/limitations/
+* https://wordpress.github.io/wordpress-playground/contributing/documentation/
+* https://github.com/adamziel/blueprints/blob/trunk/docs/index.md
+* https://www.npmjs.com/package/@wp-now/wp-now
+* https://marketplace.visualstudio.com/items?itemName=WordPressPlayground.wordpress-playground
+
+Specific tasks:
+
+* https://github.com/WordPress/wordpress-playground/issues/1254
