@@ -1,11 +1,15 @@
-Raw thoughts to organize:
+Thank you for helping document WordPress Playground!
 
-* https://wordpress.github.io/wordpress-playground/limitations/
-* https://wordpress.github.io/wordpress-playground/contributing/documentation/
+If you don't know what Playground is, skim over this [Introduction to Playground](https://developer.wordpress.org/news/2024/04/05/introduction-to-playground-running-wordpress-in-the-browser/) and the [Start Here](https://wordpress.github.io/wordpress-playground/) documentation page.
 
-Specific tasks:
+Also read [Contributing to Playground Documentation](https://wordpress.github.io/wordpress-playground/contributing/documentation/). Tl;dr is that Playground documentation is written in markdown and lives at https://github.com/WordPress/wordpress-playground/tree/trunk/packages/docs/site/docs – you'll need to propose Pull Requests to contribute.
+
+## Specific documentation tasks
 
 * [Contributing to end user documentation using Playground](https://github.com/WordPress/wordpress-playground/issues/1254)
 * [How to demo your theme or your plugin with Playground?](https://github.com/WordPress/wordpress-playground/issues/1255)
 * [How to add Pull Request previews to your repository?](https://github.com/WordPress/wordpress-playground/issues/1237)
 * [Explain Playground vs wp-now vs VS Code extension](https://github.com/WordPress/wordpress-playground/issues/1256)
+* [How to build a WordPress theme in WordPress Playground?](https://github.com/WordPress/wordpress-playground/issues/1257)
+* [Use new learning resources in Playground documentation](https://github.com/WordPress/wordpress-playground/issues/1258)
+* [Explain all the Playground repositories](https://github.com/WordPress/wordpress-playground/issues/1259)
