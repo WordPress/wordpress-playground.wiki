@@ -20,10 +20,12 @@
 
 ## JSPI, Asyncify
 
-* https://github.com/WordPress/wordpress-playground/pull/1339
-* https://github.com/WordPress/wordpress-playground/issues/251
-* https://wordpress.github.io/wordpress-playground/architecture/wasm-asyncify/
-* [JSPI experiments](https://github.com/adamziel/jspi-experiments)
 * [JS Promise Integration](https://github.com/WebAssembly/js-promise-integration)
 * [Stack switching](https://github.com/WebAssembly/stack-switching/tree/main?tab=readme-ov-file)
+* Playground resources
+    * [JSPI PR](https://github.com/WordPress/wordpress-playground/pull/1339)
+    * [JSPI issue](https://github.com/WordPress/wordpress-playground/issues/134)
+    * [Asyncify devex issue](https://github.com/WordPress/wordpress-playground/issues/251)
+    * [Asyncify doc page](https://wordpress.github.io/wordpress-playground/architecture/wasm-asyncify/)
+    * [JSPI experiments](https://github.com/adamziel/jspi-experiments)
 
