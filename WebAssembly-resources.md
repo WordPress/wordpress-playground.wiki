@@ -1,7 +1,23 @@
 ## WebAssembly in general
 
+* https://webassembly.org/
 * https://github.com/WebAssembly
-* https://webassembly.github.io/spec/core/
+* [WebAssembly Specification](https://webassembly.github.io/spec/core/)
+* [Meetings](https://github.com/WebAssembly/meetings)
+* [WASI](https://github.com/WebAssembly/WASI), [WASI preview 2](https://github.com/WebAssembly/WASI/tree/main/preview2)
+* [Design](https://github.com/WebAssembly/design)
+* [ESM Integration](https://webassembly.github.io/esm-integration/js-api/index.html#esm-integration)
+* [Component model](https://github.com/WebAssembly/component-model)
+* [WASI sockets](https://github.com/WebAssembly/wasi-sockets) with WIT interfaces.
+
+## Proposals
+
+* https://github.com/WebAssembly/proposals
+* [Memory64](https://github.com/WebAssembly/memory64)
+* [Exception handling](https://github.com/WebAssembly/exception-handling)
+* [Web Content Security Policy](https://github.com/WebAssembly/content-security-policy)
+* [JS Promise Integration](https://github.com/WebAssembly/js-promise-integration)
+* [Memory control](https://github.com/WebAssembly/memory-control)
 
 ## JSPI, Asyncify
 
