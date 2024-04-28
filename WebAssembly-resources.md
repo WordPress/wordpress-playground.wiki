@@ -16,7 +16,6 @@
 * [Memory64](https://github.com/WebAssembly/memory64)
 * [Exception handling](https://github.com/WebAssembly/exception-handling)
 * [Web Content Security Policy](https://github.com/WebAssembly/content-security-policy)
-* [JS Promise Integration](https://github.com/WebAssembly/js-promise-integration)
 * [Memory control](https://github.com/WebAssembly/memory-control)
 
 ## JSPI, Asyncify
@@ -24,5 +23,6 @@
 * https://github.com/WordPress/wordpress-playground/pull/1339
 * https://github.com/WordPress/wordpress-playground/issues/251
 * https://wordpress.github.io/wordpress-playground/architecture/wasm-asyncify/
+* [JS Promise Integration](https://github.com/WebAssembly/js-promise-integration)
 * [Stack switching](https://github.com/WebAssembly/stack-switching/tree/main?tab=readme-ov-file)
 
