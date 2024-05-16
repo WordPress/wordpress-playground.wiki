@@ -1,4 +1,6 @@
-This page contains some common Blueprint examples that you can use to get started.
+We’ve [launched the Blueprints Gallery community space](https://href.li/?https://make.wordpress.org/meta/2024/05/15/the-blueprint-gallery-share-your-wordpress-creations-with-playground/) that allows WordPress developers and extenders to share their setups as blueprints with others.
+
+This page will be moved to the [Blueprints Gallery](https://github.com/WordPress/blueprints/blob/trunk/GALLERY.md) in the future.
 
 ## PHP extensions and networking 
 
